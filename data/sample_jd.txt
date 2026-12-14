@@ -1,0 +1,49 @@
+Company: Lakkshions IT Private Limited
+Job Title: Python Intern
+Location: Hyderabad, Telangana (Work from Office)
+Employment Type: Internship
+Experience: Freshers
+Qualification: B.Tech (Any branch)
+
+Passed out: 2023, 2024, 2025 and 2026.
+
+About the Company
+
+Lakkshions IT Private Limited is an IT solutions and product development company specializing in software development, AI-powered solutions, automation, and enterprise applications.
+
+We are looking for enthusiastic and motivated Python Developer Interns who are passionate about programming, problem-solving, and learning new technologies.
+
+Key Responsibilities
+
+Develop, test, and maintain Python applications.
+Write clean, efficient, and reusable Python code.
+Support automation scripts and data-processing tasks.
+Identify, troubleshoot, and fix application bugs.
+Collaborate with senior developers on live projects.
+Participate in code reviews, testing, and documentation.
+Explore AI/ML concepts and assist in AI-related development activities when required.
+Learn and implement new technologies based on project requirements.
+
+Required Technical Skills
+
+Strong knowledge of Python programming.
+Understanding of Object-Oriented Programming (OOP).
+Familiarity with data structures and basic algorithms.
+Basic understanding of SQL and databases.
+Knowledge of HTML, CSS, and JavaScript is an added advantage.
+Familiarity with Git and GitHub.
+Good debugging and logical problem-solving skills.
+
+Internship Benefits
+
+Hands-on experience with real-time development projects.
+Mentorship and technical guidance from experienced developers.
+Exposure to backend development, automation, and AI technologies.
+Opportunity to develop practical software engineering skills.
+Internship completion certificate, subject to successful completion.
+Potential opportunity for full-time employment based on performance and business requirements.
+
+Key Skills
+
+Python, HTML, CSS, JavaScript
+React.js, DevOps, CI/CD, Jenkins, Docker, Kubernetes, AWS, GitHub, Azure

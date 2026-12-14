@@ -1,0 +1,149 @@
+{
+  "AI Engineer": [
+    "python",
+    "r or java",
+    "tensorflow",
+    "pytorch",
+    "scikit-learn"
+  ],
+  "Asst. Manager/ Manger (Administrative)": [
+    "administration",
+    "health safety and environment",
+    "safety and security management"
+  ],
+  "Business Development Executive": [
+    "fast typing skill"
+  ],
+  "Civil Engineer": [
+    "autocad",
+    "etabs",
+    "microsoft office suite",
+    "ms project"
+  ],
+  "Data Engineer": [
+    "azure",
+    "big data",
+    "data analytics",
+    "etl tools",
+    "power bi",
+    "sql"
+  ],
+  "Data Science Engineer": [
+    "business analysis",
+    "effective communication skills",
+    "java",
+    "rest api design",
+    "soft skills",
+    "software development"
+  ],
+  "Database Administrator (DBA)": [
+    "database administrator dba",
+    "database management",
+    "elasticsearch",
+    "mongodb",
+    "mysql database",
+    "nosql database",
+    "redis"
+  ],
+  "DevOps Engineer": [
+    "ansible",
+    "aws cloud",
+    "cloud platform",
+    "devops",
+    "dockers and kubernetes",
+    "java",
+    "reactjs",
+    "terraform"
+  ],
+  "Executive - VAT": [
+    "vat and tax"
+  ],
+  "Executive/ Senior Executive- Trade Marketing, Hygiene Products": [
+    "brand promotion",
+    "campaign management",
+    "field supervision",
+    "merchandising",
+    "promotional activities",
+    "trade marketing"
+  ],
+  "Executive/ Sr. Executive -IT": [],
+  "Full Stack Developer (Python,React js)": [],
+  "HR Officer": [
+    "human resource management"
+  ],
+  "Head of Internal Control & Compliance (ICC) - SEVP/DMD": [
+    "audit and inspection",
+    "banking",
+    "internal audit"
+  ],
+  "Intern (Generative AI Engineering - 2D/3D Image Generation)": [],
+  "Machine Learning (ML) Engineer": [],
+  "Management Trainee - Mechanical": [
+    "computer skill",
+    "good communication skills",
+    "mechanical engineering"
+  ],
+  "Manager- Human Resource Management (HRM)": [
+    "hrm report",
+    "human resource management",
+    "ngo"
+  ],
+  "Marketing Officer": [
+    "corporate marketing",
+    "facebook ads manager",
+    "facebook campaign",
+    "facebook marketing",
+    "google ads",
+    "google analytics",
+    "market researc",
+    "marketing",
+    "search engine optimization seo"
+  ],
+  "Mechanical Designer": [
+    "autocad",
+    "solidworks"
+  ],
+  "Mechanical Engineer": [
+    "maintenance and troubleshooting",
+    "mechanical"
+  ],
+  "Network Support Engineer": [
+    "gpon",
+    "hardware networking",
+    "iig",
+    "isp",
+    "it enabled services",
+    "olt and onu"
+  ],
+  "Project Coordinator (Civil)": [
+    "auto cad 2d 3d",
+    "civil 3d",
+    "civil construction",
+    "civil engineering"
+  ],
+  "Senior Software Engineer": [],
+  "Senior iOS Engineer": [
+    "ios",
+    "ios app developer",
+    "ios application development",
+    "ios development",
+    "mobile apps developer ios",
+    "native ios",
+    "swift ios",
+    "swift ui"
+  ],
+  "Site Engineer": [
+    "autocad",
+    "communication and negotiation skills",
+    "internet",
+    "ms office"
+  ],
+  "Sr.Officer / Executive - Internal Audit": [
+    "internal audit and compliance"
+  ],
+  "System Administrator (Operation & Maintenance of Server, Storage & Service Desk System)": [
+    "cisco",
+    "linux",
+    "operation maintenance of server"
+  ]
+}
